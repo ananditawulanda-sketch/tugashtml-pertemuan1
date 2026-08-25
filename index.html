@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Website Portofolio Dita</title>
+
+    <meta name="description"
+        content="Website Portofolio Anandita Wulanda Limbong">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- MENU -->
+    <nav>
+        <div class="wrapper">
+            <div class="menu">
+                <ul>
+                    <li><a href="#beranda">Beranda</a></li>
+                    <li><a href="#tentang-saya">Tentang Saya</a></li>
+                    <li><a href="#riwayat">Riwayat Pendidikan</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO / BERANDA -->
+    <header id="beranda">
+
+        <div class="header-opacity"></div>
+
+        <div class="header-jumbotron">
+
+            <h1>Adita Room</h1>
+
+            <h2>Landing Page Pribadi</h2>
+
+            <p>
+                Klik untuk mulai melihat lebih jauh
+            </p>
+
+            <a href="#tentang-saya" class="button button-xl">
+                Let's Get Started
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- TENTANG SAYA -->
+    <section id="tentang-saya">
+
+        <div class="wrapper">
+
+            <h2>Tentang Saya</h2>
+
+            <p>
+                Anandita Wulanda Limbong <br>
+                08.12.07 <br>
+                Kisaran
+            </p>
+
+            <div>
+
+                <div class="foto">
+                    <figure>
+                        <img src="images/foto-anandita.jpeg"
+                             alt="Foto Anandita Wulanda Limbong">
+                        <figcaption>Foto Anandita Wulanda Limbong</figcaption>
+                    </figure>
+                </div>
+
+                <div class="desc">
+
+                    <p>
+                        Saya merupakan mahasiswa Program Studi S1 Ilmu Komputer,
+                        Universitas Negeri Medan (UNIMED), angkatan 2025, dan berasal
+                        dari Medan. Saya memilih Program Studi Ilmu Komputer karena
+                        menurut saya ilmu yang dipelajari akan berguna untuk masa depan.
+                    </p>
+
+                    <p>
+                        Saat ini saya sedang mempelajari dasar-dasar pemrograman,
+                        khususnya HTML dan CSS. Saya memiliki minat untuk terus
+                        mempelajari hal-hal baru, terutama yang berkaitan dengan
+                        teknologi.
+                    </p>
+
+                    <p>
+                        Ke depannya, saya ingin menjadi seorang pengajar dan dapat
+                        membagikan ilmu yang saya miliki kepada orang lain.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RIWAYAT PENDIDIKAN -->
+    <section id="riwayat">
+
+        <div class="wrapper">
+
+            <h2>Riwayat Pendidikan</h2>
+
+            <p>
+                Saya menempuh pendidikan tingkat SMP di
+                <strong>SMP Muhammadiyah 01 Medan</strong>,
+                kemudian melanjutkan pendidikan tingkat SMA di
+                <strong>SMA Muhammadiyah 01 Medan</strong>.
+            </p>
+
+            <p>
+                Saat ini saya sedang menempuh pendidikan S1 Ilmu Komputer
+                di <strong>Universitas Negeri Medan (UNIMED)</strong>.
+            </p>
+
+        </div>
+
+    </section>
+
+<!-- KONTAK -->
+<section id="kontak" class="kontak">
+
+    <div class="wrapper">
+
+        <h2 class="section-title">
+            Hubungi Saya
+        </h2>
+
+        <p class="kontak-subtitle">
+            Jika ingin menghubungi saya, silakan isi form di bawah ini.
+        </p>
+
+        <div class="kontak-container">
+
+            <!-- INFORMASI KONTAK -->
+            <div class="kontak-info">
+
+                <h3>
+                    Kontak Saya
+                </h3>
+
+                <p>
+                    Jangan ragu untuk menghubungi saya melalui
+                    form yang tersedia.
+                </p>
+
+                <div class="info-item">
+
+                    <strong>📧 Email</strong>
+
+                    <span>
+                        ananditawulanda@gmail.com
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORM KONTAK -->
+            <form action="https://formsubmit.co/ananditawulanda@gmail.com"
+                  method="POST"
+                  class="kontak-form">
+
+                <label for="nama">Nama</label>
+
+                <input type="text"
+                       id="nama"
+                       name="nama"
+                       placeholder="Ketikkan nama kamu"
+                       required>
+
+
+                <label for="email">Email</label>
+
+                <input type="email"
+                       id="email"
+                       name="email"
+                       placeholder="Ketik email kamu"
+                       required>
+
+
+                <label for="subjek">Subjek</label>
+
+                <input type="text"
+                       id="subjek"
+                       name="subjek"
+                       placeholder="Subjek"
+                       required>
+
+
+                <label for="pesan">Pesan</label>
+
+                <textarea id="pesan"
+                          name="pesan"
+                          rows="6"
+                          placeholder="Tulis pesan kamu..."
+                          required></textarea>
+
+
+                <input type="hidden"
+                       name="_subject"
+                       value="Pesan Baru dari Website Portofolio">
+
+                <input type="hidden"
+                       name="_captcha"
+                       value="false">
+
+
+                <button type="submit" class="btn-kirim">
+                    Kirim Pesan
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+   
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Anandita Wulanda Limbong. 
+        </p>
+
+    </footer>
+
+</body>
+</html>
